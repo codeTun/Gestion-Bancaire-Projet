@@ -1,0 +1,100 @@
+{
+  "5001": {
+    "code_cpt": 5001,
+    "code_cli": 1001,
+    "d_cpt": "2025-10-28T21:29:14.705300",
+    "solde": "1500.000",
+    "actif": true,
+    "historique": []
+  },
+  "5002": {
+    "code_cpt": 5002,
+    "code_cli": 1002,
+    "d_cpt": "2025-10-28T21:29:14.706297",
+    "solde": "2750.500",
+    "actif": true,
+    "historique": []
+  },
+  "5003": {
+    "code_cpt": 5003,
+    "code_cli": 1003,
+    "d_cpt": "2025-10-28T21:29:14.706297",
+    "solde": "892.250",
+    "actif": true,
+    "historique": []
+  },
+  "5004": {
+    "code_cpt": 5004,
+    "code_cli": 1004,
+    "d_cpt": "2025-10-28T21:29:14.707297",
+    "solde": "3200.000",
+    "actif": true,
+    "historique": []
+  },
+  "5005": {
+    "code_cpt": 5005,
+    "code_cli": 1005,
+    "d_cpt": "2025-10-28T21:30:18.984286",
+    "solde": "1000.000",
+    "actif": true,
+    "historique": [
+      {
+        "date": "2025-10-28T21:31:21.779827",
+        "type": "versement",
+        "montant": "300",
+        "ancien_solde": "250.000",
+        "nouveau_solde": "550.000",
+        "description": "manque"
+      },
+      {
+        "date": "2025-10-28T21:31:33.899826",
+        "type": "retrait",
+        "montant": "300",
+        "ancien_solde": "550.000",
+        "nouveau_solde": "250.000",
+        "description": "manque"
+      },
+      {
+        "date": "2025-10-28T21:32:03.593787",
+        "type": "versement",
+        "montant": "1000",
+        "ancien_solde": "250.000",
+        "nouveau_solde": "1250.000",
+        "description": "Freelance"
+      },
+      {
+        "date": "2025-10-28T21:32:16.054473",
+        "type": "retrait",
+        "montant": "250",
+        "ancien_solde": "1250.000",
+        "nouveau_solde": "1000.000",
+        "description": "tva"
+      }
+    ]
+  },
+  "5006": {
+    "code_cpt": 5006,
+    "code_cli": 1006,
+    "d_cpt": "2025-10-28T21:36:02.876616",
+    "solde": "19750",
+    "actif": true,
+    "historique": [
+      {
+        "date": "2025-10-28T21:37:13.110326",
+        "type": "retrait",
+        "montant": "500",
+        "ancien_solde": "20000",
+        "nouveau_solde": "19500",
+        "description": "fa9rii"
+      },
+      {
+        "date": "2025-10-28T21:37:36.251660",
+        "type": "versement",
+        "montant": "250",
+        "ancien_solde": "19500",
+        "nouveau_solde": "19750",
+        "description": "freelance"
+      }
+    ]
+  }
+}

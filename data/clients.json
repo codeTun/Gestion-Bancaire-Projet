@@ -1,0 +1,56 @@
+{
+  "1001": {
+    "code_cli": 1001,
+    "nom": "Dupont",
+    "prenom": "Jean",
+    "telephone": "21612345678",
+    "email": "jean.dupont@email.com",
+    "adresse": "Adresse Dupont",
+    "date_creation": "2025-10-28T21:29:14.701339"
+  },
+  "1002": {
+    "code_cli": 1002,
+    "nom": "Martin",
+    "prenom": "Sophie",
+    "telephone": "21698765432",
+    "email": "sophie.martin@email.com",
+    "adresse": "Adresse Martin",
+    "date_creation": "2025-10-28T21:29:14.703280"
+  },
+  "1003": {
+    "code_cli": 1003,
+    "nom": "Ben Ali",
+    "prenom": "Ahmed",
+    "telephone": "21655555555",
+    "email": "ahmed.benali@email.com",
+    "adresse": "Adresse Ben Ali",
+    "date_creation": "2025-10-28T21:29:14.703280"
+  },
+  "1004": {
+    "code_cli": 1004,
+    "nom": "Trabelsi",
+    "prenom": "Fatma",
+    "telephone": "21644444444",
+    "email": "fatma.trabelsi@email.com",
+    "adresse": "Adresse Trabelsi",
+    "date_creation": "2025-10-28T21:29:14.704290"
+  },
+  "1005": {
+    "code_cli": 1005,
+    "nom": "Iheb",
+    "prenom": "Elazheri",
+    "telephone": "21658250125",
+    "email": "iheblazhary@gmail.com",
+    "adresse": "",
+    "date_creation": "2025-10-28T21:29:57.290685"
+  },
+  "1006": {
+    "code_cli": 1006,
+    "nom": "naimi",
+    "prenom": "rahma",
+    "telephone": "21664567587",
+    "email": "rahma@gmail.com",
+    "adresse": "",
+    "date_creation": "2025-10-28T21:35:27.523035"
+  }
+}

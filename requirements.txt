@@ -1,0 +1,14 @@
+# Dépendances pour le Système de Gestion de Comptes Bancaires
+# Tkinter est inclus par défaut avec Python
+
+# Base de données PostgreSQL
+psycopg2-binary>=2.9.0
+
+# Modules standards Python (inclus par défaut)
+# datetime
+# json
+# re
+# os
+# tkinter
+# decimal
+# logging
